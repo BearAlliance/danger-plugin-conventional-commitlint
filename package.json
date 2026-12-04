@@ -107,6 +107,6 @@
     "@commitlint/types": "20.5.0"
   },
   "peerDependencies": {
-    "danger": "^13.0.10"
+    "danger": "^13.0.10 || ^14.0.4"
   }
 }
