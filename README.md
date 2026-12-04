@@ -9,7 +9,7 @@ A [danger](https://github.com/danger/danger-js) plugin to lint commit messages w
 
 ## Requirements
 
-This plugin supports Node.js 22 or later and requires [danger](https://github.com/danger/danger-js) 13.x as its host runtime.
+This plugin supports Node.js 22 or later and requires [danger](https://github.com/danger/danger-js) 13.x or 14.x as its host runtime.
 
 ## Usage
 
