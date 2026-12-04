@@ -32,7 +32,7 @@
     "prettier:check": "prettier --check --ignore-path .gitignore .",
     "prettier:write": "prettier --write --ignore-path .gitignore .",
     "lint": "eslint \"src/**/*.ts\"",
-    "prepare": "husky install"
+    "prepare": "husky"
   },
   "license": "MIT",
   "engines": {
@@ -57,8 +57,8 @@
     "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^8.74.0",
     "babel-jest": "^30.5.2",
-    "commitizen": "^5.0.1",
-    "cz-conventional-changelog": "^4.0.0",
+    "commitizen": "^5.0.2",
+    "cz-conventional-changelog": "^5.0.0",
     "danger": "^13.0.10",
     "eslint": "^10.16.0",
     "globals": "^17.15.0",
@@ -73,7 +73,7 @@
   },
   "config": {
     "commitizen": {
-      "path": "cz-conventional-changelog"
+      "path": "./node_modules/cz-conventional-changelog"
     }
   },
   "lint-staged": {
